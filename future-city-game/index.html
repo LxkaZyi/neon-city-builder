@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#07111f" />
+  <title>Neon City Builder</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">Futuristisches Aufbau-Spiel</div>
+        <h1>Neon City</h1>
+      </div>
+      <button id="saveBtn" class="ghost">Speichern</button>
+    </header>
+
+    <section class="stats">
+      <div><span>Level</span><b id="level">1</b></div>
+      <div><span>XP</span><b id="xp">0</b></div>
+      <div><span>Credits</span><b id="credits">0</b></div>
+      <div><span>Energie</span><b id="energy">0</b></div>
+    </section>
+
+    <main class="layout">
+      <section class="city-panel">
+        <div class="panel-head">
+          <h2>Stadtgebiet</h2>
+          <p id="story">Baue dein erstes Energiezentrum und starte die Kolonie.</p>
+        </div>
+        <div id="grid" class="grid"></div>
+      </section>
+
+      <section class="side-panel">
+        <div class="tabs">
+          <button class="tab active" data-tab="build">Bauen</button>
+          <button class="tab" data-tab="upgrade">Upgrades</button>
+          <button class="tab" data-tab="log">Log</button>
+        </div>
+
+        <div id="build" class="tabPage active">
+          <h2>Gebäude</h2>
+          <div id="buildings" class="cards"></div>
+        </div>
+
+        <div id="upgrade" class="tabPage">
+          <h2>Stadtwerte</h2>
+          <div class="bigcard">
+            <p>Produktion alle 5 Sekunden</p>
+            <h3 id="incomeText">0 Credits / 0 Energie</h3>
+          </div>
+          <button id="collectBtn" class="primary full">Produktion einsammeln</button>
+          <button id="resetBtn" class="danger full">Spielstand löschen</button>
+        </div>
+
+        <div id="log" class="tabPage">
+          <h2>Ereignisse</h2>
+          <div id="logList" class="log"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
